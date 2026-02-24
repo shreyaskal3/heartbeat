@@ -1,0 +1,2 @@
+"""RAG heartbeat prototype package."""
+
